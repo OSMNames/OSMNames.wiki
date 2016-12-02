@@ -1,5 +1,7 @@
-More documentation:
+Documentation:
+* http://osmnames.org/docs/
 * http://osmnames.readthedocs.io/en/latest/
+* Thesis Egloff 2016: https://eprints.hsr.ch/544/
 
 Other sources:
 * https://wiki.openstreetmap.org/wiki/Osmgeoref
