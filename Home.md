@@ -12,11 +12,8 @@ Notes about (tag) list of toponyms in OSMNames (see [issue #48](https://github.c
  * natural => water / bay
  * waterway => river / riverbank / stream / canal / drain / ditch
 * mountains, hills
- * ...
 * island
- * ...
 * desert
- * ....
 
 ## Building Addresses
 
