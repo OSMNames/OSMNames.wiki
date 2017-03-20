@@ -15,6 +15,10 @@ Notes about (tag) list of toponyms in OSMNames (see [issue #48](https://github.c
 * island
 * desert
 
+Notes:
+* Which ranking to relate to each object? See e.g. Nominatim https://wiki.openstreetmap.org/wiki/Nominatim/Development_overview, https://github.com/openstreetmap/Nominatim/blob/master/sql/functions.sql
+* Which bbox to relate to each point object? no? default (=> open new issue about that?)
+
 ## Building Addresses
 
 ### Notes about collecting building address info:
