@@ -7,6 +7,7 @@ Documentation:
 
 Notes about (tag) list of toponyms in OSMNames (see [issue #48](https://github.com/OSMNames/OSMNames/issues/48) ):
 * mountains, hills => "natural=peak" (point, area)
+    - Note (Simran): At the moment, there does not exist a tag for hills. However, a tag `peak=hill` has been proposed. Please see the [wiki](http://wiki.openstreetmap.org/wiki/Tag:natural%3Dpeak#Possible_Tagging_Mistakes) for the tag `natural=peak` and [proposed features](http://wiki.openstreetmap.org/wiki/Proposed_features/peak).
 * water bodies
  * (reject covered=>yes, see https://github.com/openmaptiles/openmaptiles/blob/master/layers/water/mapping.yaml
  * landuse => reservoir
